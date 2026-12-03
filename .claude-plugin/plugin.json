@@ -1,6 +1,6 @@
 {
   "name": "smart-compact",
-  "version": "0.3.2",
+  "version": "0.3.3",
   "description": "Compacts at the right moment: after a commit or green tests, a minute before the prompt cache expires, or when Claude asks for it with its own request_compact tool.",
   "author": {
     "name": "hellosverre",
@@ -53,12 +53,6 @@
       "title": "Compact while idle, before the cache expires",
       "description": "Off: only suggest it. On: compact one minute before expiry while the summary still reads from cache.",
       "default": false
-    },
-    "backup": {
-      "type": "boolean",
-      "title": "Back up before compacting",
-      "description": "On: before every compact, the full conversation is copied to its own session, listed in /resume as 'Before compact <time>'.",
-      "default": true
     }
   }
 }
